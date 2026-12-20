@@ -1,0 +1,678 @@
+{
+  "05f2653b8ea3d56eb0327784": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Wants to schedule a discovery call to discuss building a Q1 prototype for generative AI and agentic systems",
+      "label": "Interested",
+      "meeting_time_requested": null,
+      "name": "Carlos Mendez",
+      "off_topic": false,
+      "questions_asked": [
+        "Could we schedule a discovery call?"
+      ]
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "carlos.mendez@solis-energy.example.com"
+  },
+  "175651caad5a82d45d906209": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Request an overview of AI/ML capabilities and examples of predictive maintenance projects delivered by the company.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": "Vikram",
+      "off_topic": false,
+      "questions_asked": [
+        "Could you send over an overview of your AI/ML capabilities?",
+        "Could you provide any past examples of predictive maintenance projects you have delivered?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "vikram.joshi@crestmfg.example.com"
+  },
+  "1aa166f6b1fb5d577dac86cf": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender sarcastically declines the proposal and shows no interest in buying custom software.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "fiona.grant@meridian-media.example.com"
+  },
+  "26f5e1df9ce31c3e9bd1bef3": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Schedule an introductory call to discuss a generative AI document\u2011triage project for VerveHealth",
+      "label": "Interested",
+      "meeting_time_requested": "early next week",
+      "name": "Meera Krishnan",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "meera@vervehealth.example.com"
+  },
+  "2af50eeb852f6681133b220e": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "They want to schedule a 20\u2011minute introductory call next week to discuss agentic AI workflows.",
+      "label": "Interested",
+      "meeting_time_requested": "next week",
+      "name": "Priya Menon",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "priya.menon@northstar-ops.example.com"
+  },
+  "2dbe537a19be2cb91824a533": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "They want to schedule a call to discuss AI agents for a pilot project.",
+      "label": "Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "sanjay.rao@finpulse.example.com"
+  },
+  "30456aa7d173537e14c24210": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Requesting more details about AI services",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Details?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "elena@novadata.example.com"
+  },
+  "308d02a2d6e061dc39a5f5e6": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants details on generative AI security practices and private VPC deployment support for regulated industries.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Could you share more information about your generative AI security practices?",
+        "Do you support private VPC deployments for regulated industries?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "david.okonkwo@trustshield.example.com"
+  },
+  "319bd24c10503b306a95430c": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Sender declines the offer",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "greg.miller@ironworks.example.com"
+  },
+  "3840b985dc5107da5af35a14": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants more information about AI Services' experience building production agentic systems and the typical discovery-to-pilot timeline before scheduling a call.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": "Rohan Kulkarni",
+      "off_topic": false,
+      "questions_asked": [
+        "Can you share details about AI Services' experience building production agentic systems?",
+        "What does a typical discovery-to-pilot timeline look like?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "rohan.k@swiftfreight.example.com"
+  },
+  "46fbd6092135cf006f96a795": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to know whether AI Services provides standalone data science audit services.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Do you offer standalone data science audits?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "laura.chen@meadowhealth.example.com"
+  },
+  "4fdaada5d8808b0c50e63557": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender declines the AI services pitch.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "nate.collins@brickhouse.example.com"
+  },
+  "590e9daee8f531ac6d17c80e": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to unsubscribe from further communications.",
+      "label": "Unsubscribe",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Unsubscribe",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "lisa.wang@pinecone-logistics.example.com"
+  },
+  "650770231139872b0c0f5d34": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": "2027-01-20",
+      "follow_up_phrase": "please follow up after that",
+      "intent": "They are currently in a code freeze and ask to be contacted after January 20, 2027.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "helen.park@riviera-commerce.example.com"
+  },
+  "6b975100f6a96c130fc625a8": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": "2027-03-01",
+      "follow_up_phrase": "around March 1, 2027",
+      "intent": "They ask to be contacted again around March 1, 2027 regarding AI services.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "varun.kapoor@quantaledger.example.com"
+  },
+  "7af8dae95c5bc95f21a4c91d": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender declines interest, stating they handle all software and data initiatives internally and are not looking for external partners.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": "Claire Bennett",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "cbennett@oakridge-law.example.com"
+  },
+  "7bafba70ea3b7bceb0699b10": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "They are not evaluating AI Services because they have a multi-year agreement with another analytics vendor.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": "Thomas Reed",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "treed@silverline-auto.example.com"
+  },
+  "7bcabe2be3b481a75ab295fb": {
+    "body_emails_found": [
+      "ops-lead@cobaltlabs.example.com"
+    ],
+    "email_mismatch": true,
+    "extraction": {
+      "company": "Cobalt Labs",
+      "contact_email_in_body": "ops-lead@cobaltlabs.example.com",
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to schedule an introductory call next week to discuss building a custom internal LLM assistant for their operations desk.",
+      "label": "Interested",
+      "meeting_time_requested": null,
+      "name": "Nina Patel",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "nina.patel@cobaltlabs.example.com"
+  },
+  "7db812d8ef51b31393c7480f": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Requesting pricing information.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Cost?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "samir@orbitware.example.com"
+  },
+  "84ab4bc5ad740c6acb3413a4": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Inquire about Snowflake/dbt support and EU data residency compliance",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": "Hannah Meyer",
+      "off_topic": false,
+      "questions_asked": [
+        "Do you work with Snowflake and dbt stacks for analytics engagements?",
+        "Can your team support EU data residency requirements?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "hannah@brightretail.example.com"
+  },
+  "8a9242a0b829e3fe5fc1cc82": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Schedule a quick introductory call next Wednesday to discuss an agentic support bot.",
+      "label": "Interested",
+      "meeting_time_requested": "2026-12-23",
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "benjamin.hart@stratoscloud.example.com"
+  },
+  "8e2729dc8b736aad586bc676": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender sarcastically dismisses the generative AI offering, indicating no interest.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "derek.cho@vertexlabs.example.com"
+  },
+  "ba767729ba7d547e33d41a05": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender declines the outreach, stating it is not relevant to their team.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "arpit@kinetix-media.example.com"
+  },
+  "bb06e3f2aa01f4d891fa1333": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": "2027-01-06",
+      "follow_up_phrase": "Jan 6",
+      "intent": "The sender is currently on leave and will respond after Jan 6.",
+      "label": "Out of Office",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Out of Office",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "divya.nair@keralatech.example.com"
+  },
+  "bfc7fcb4c019a35863d5def1": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": "2027-04-01",
+      "follow_up_phrase": "next quarter around April 1, 2027",
+      "intent": "They want to be contacted after April 1, 2027 when their Q2 budget opens.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "martin.klein@nordicfreight.example.com"
+  },
+  "c9efc9551bae1b3d4090054f": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender states they do not need AI services because their in-house team handles everything.",
+      "label": "Not Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Not Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "manish.agarwal@apexdist.example.com"
+  },
+  "cb78bfd8ec5af8d39838b03a": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to know if we build custom data pipelines and BI dashboards for mid-size e-commerce teams and what tech stack we use.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Do you build custom data pipelines and BI dashboards for mid-size e-commerce teams?",
+        "What tech stack do you typically use?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "amrita.sen@cartloom.example.com"
+  },
+  "d2bfa65f694d4a24e74ef5ae": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants details and case studies about custom software and data analytics services.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "Aap log custom software aur data analytics dono karte ho kya?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "pooja.desai@bharatfin.example.com"
+  },
+  "d6a9371a97513eff2019bb72": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to be unsubscribed from the outreach list.",
+      "label": "Unsubscribe",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Unsubscribe",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "shreya.bose@urbangrid.example.com"
+  },
+  "d8086fb57708a56d766818c2": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to schedule a 15\u2011minute call on Tuesday to discuss an AI agents project.",
+      "label": "Interested",
+      "meeting_time_requested": "Tuesday",
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "kabir.sharma@desicart.example.com"
+  },
+  "d99fe950677bf4334481c65b": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Share case studies on data analytics.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "arjun.mehta@clearroute.example.com"
+  },
+  "e33d275441e049959083ce11": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "The sender wants to know the typical timeline and engagement model for building a Generative AI solution.",
+      "label": "Needs More Info",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": [
+        "How long does it typically take to build a Generative AI solution?",
+        "What is your engagement model?"
+      ]
+    },
+    "label": "Needs More Info",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "siddharth@indigologistics.example.com"
+  },
+  "ec27beae1f398bf7a4bc9636": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Wants to schedule a call to discuss the Agentic AI pilot",
+      "label": "Interested",
+      "meeting_time_requested": null,
+      "name": null,
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "omar.farooq@atlaspay.example.com"
+  },
+  "f0dbe39a61bbb7bfa7509dec": {
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extraction": {
+      "company": null,
+      "contact_email_in_body": null,
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "intent": "Wants to schedule a discovery call to discuss a custom analytics pipeline project.",
+      "label": "Interested",
+      "meeting_time_requested": null,
+      "name": "Daniel Brooks",
+      "off_topic": false,
+      "questions_asked": []
+    },
+    "label": "Interested",
+    "model_used": "openai/gpt-oss-120b",
+    "sender_email": "d.brooks@harborfin.example.com"
+  }
+}

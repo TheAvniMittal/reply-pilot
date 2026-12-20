@@ -1,0 +1,319 @@
+[
+  {
+    "id": "eval-001",
+    "split": "dev",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "priya.menon@northstar-ops.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": "Priya Menon",
+      "company": null,
+      "intent": "They want to schedule a 20\u2011minute introductory call next week to discuss agentic AI workflows.",
+      "meeting_time_requested": "next week",
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi AI Services team,  Thanks for reaching out! We've been looking into agentic AI workflows to speed up our op"
+  },
+  {
+    "id": "eval-004",
+    "split": "dev",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "rohan.k@swiftfreight.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": "Rohan Kulkarni",
+      "company": null,
+      "intent": "The sender wants more information about AI Services' experience building production agentic systems and the typical discovery-to-pilot timeline before scheduling a call.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Can you share details about AI Services' experience building production agentic systems?",
+        "What does a typical discovery-to-pilot timeline look like?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi,  Before hopping on a call, could you share a bit more about AI Services' experience building production ag"
+  },
+  {
+    "id": "eval-010",
+    "split": "dev",
+    "tags": [
+      "clear",
+      "auto_reply"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'automatic reply' (return_date: 2027-01-05)",
+    "sender_email": "ananya.iyer@pulsebio.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": "2027-01-05",
+      "contact_email_in_body": null
+    },
+    "body_preview": "Thank you for your email. I am out of office until January 5, 2027 with limited access to email. I will respon"
+  },
+  {
+    "id": "eval-011",
+    "split": "dev",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'on leave until' (return_date: 2026-12-29)",
+    "sender_email": "kpatel@metrogrid.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": "2026-12-29",
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi, I am currently on leave until December 29, 2026 and away from my desk. Will review emails once I am back."
+  },
+  {
+    "id": "eval-013",
+    "split": "dev",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'remove me'",
+    "sender_email": "mhenderson@peakcapital.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Please remove me from your mailing list."
+  },
+  {
+    "id": "eval-016",
+    "split": "dev",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "samir@orbitware.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "Requesting pricing information.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Cost?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Cost?"
+  },
+  {
+    "id": "eval-022",
+    "split": "dev",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "kabir.sharma@desicart.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to schedule a 15\u2011minute call on Tuesday to discuss an AI agents project.",
+      "meeting_time_requested": "Tuesday",
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Haan interested hoon, AI agents wale project ke liye Tuesday ko 15 min call kar sakte hain?"
+  },
+  {
+    "id": "eval-027",
+    "split": "dev",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'band karo'",
+    "sender_email": "rajesh.k@fastmove.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Bhai please ye mails band karo, mujhe email mat bhejo."
+  },
+  {
+    "id": "eval-028",
+    "split": "dev",
+    "tags": [
+      "sarcasm"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "nate.collins@brickhouse.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender declines the AI services pitch.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Oh wow, another cold email promising AI magic\u2014just what my Monday morning was missing. Hard pass."
+  },
+  {
+    "id": "eval-033",
+    "split": "dev",
+    "tags": [
+      "mixed_intent"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "sanjay.rao@finpulse.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": null,
+      "company": null,
+      "intent": "They want to schedule a call to discuss AI agents for a pilot project.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Stop sending generic mails, but call me about AI agents\u2014we're scoping a pilot this month."
+  },
+  {
+    "id": "eval-037",
+    "split": "dev",
+    "tags": [
+      "soft_deferral"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "martin.klein@nordicfreight.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "They want to be contacted after April 1, 2027 when their Q2 budget opens.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": "2027-04-01",
+      "follow_up_phrase": "next quarter around April 1, 2027",
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Not now, check back next quarter around April 1, 2027 once our Q2 budget opens up."
+  },
+  {
+    "id": "eval-042",
+    "split": "dev",
+    "tags": [
+      "unknown_sender_enquiry"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "amrita.sen@cartloom.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to know if we build custom data pipelines and BI dashboards for mid-size e-commerce teams and what tech stack we use.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Do you build custom data pipelines and BI dashboards for mid-size e-commerce teams?",
+        "What tech stack do you typically use?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi, I came across AI Services online. Do you build custom data pipelines and BI dashboards for mid-size e-comm"
+  }
+]

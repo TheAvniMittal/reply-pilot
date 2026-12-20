@@ -1,0 +1,31 @@
+# Core configuration & validation
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+email-validator>=2.2.0
+PyYAML>=6.0.2
+
+# Database (SQLAlchemy + psycopg 3 for Neon PostgreSQL)
+SQLAlchemy>=2.0.35
+psycopg[binary]>=3.2.0
+
+# Agent orchestration & checkpointers
+langgraph>=0.2.35
+langgraph-checkpoint-postgres>=2.0.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# LLM client (Groq)
+groq>=0.11.0
+
+# API & UI
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.38.0
+
+# HTML knowledge-base parsing, HTTP client & confusion-matrix rendering
+beautifulsoup4>=4.12.3
+httpx>=0.27.0
+Pillow>=10.0.0
+
+# Testing
+pytest>=8.3.0

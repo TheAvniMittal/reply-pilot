@@ -1,0 +1,21 @@
+# Fictional company profile for ReplyPilot.
+# Kept in YAML so company identity and tone rules are never hardcoded in Python.
+# Note: contact_email is loaded at runtime from GMAIL_ADDRESS in .env.
+
+company_name: "AI Services"
+sign_off: "AI Services Team"
+
+services:
+  - "AI/ML"
+  - "Generative AI and agentic systems"
+  - "Data science and analytics"
+  - "Custom software"
+
+tone:
+  style: "concise, polite, professional"
+  max_words: 150
+  no_pricing: true
+  no_promises: true
+  no_meeting_confirmations: true
+  no_calendar_link: true
+  scheduling_guidance: "Ask for the prospect's availability and say the team will confirm."

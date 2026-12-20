@@ -1,0 +1,448 @@
+[
+  {
+    "id": "eval-001",
+    "sender": "priya.menon@northstar-ops.example.com",
+    "subject": "Re: AI Services — Agentic Workflows",
+    "body": "Hi AI Services team,\n\nThanks for reaching out! We've been looking into agentic AI workflows to speed up our operations desk. Could we set up a 20-minute intro call next week?\n\nBest,\nPriya Menon",
+    "true_label": "Interested",
+    "tags": ["clear"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-002",
+    "sender": "d.brooks@harborfin.example.com",
+    "subject": "Re: Custom Software & Analytics from AI Services",
+    "body": "Hello,\n\nThis is timely—we're planning a custom analytics pipeline in Q1 and would love to explore working with AI Services. Please share a couple of times that work for a discovery call.\n\nThanks,\nDaniel Brooks\n\n> Sent by AI Services\n> Click here to unsubscribe from outreach emails.",
+    "true_label": "Interested",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-003",
+    "sender": "meera@vervehealth.example.com",
+    "subject": "Re: Generative AI solutions for VerveHealth",
+    "body": "Hi team,\n\nWe are actively scoping a generative AI document-triage project and AI Services looks like a strong match. Let's connect for an introductory call early next week.\n\nRegards,\nMeera Krishnan",
+    "true_label": "Interested",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-004",
+    "sender": "rohan.k@swiftfreight.example.com",
+    "subject": "Re: AI Services — Generative AI & Agentic Systems",
+    "body": "Hi,\n\nBefore hopping on a call, could you share a bit more about AI Services' experience building production agentic systems and what a typical discovery-to-pilot timeline looks like?\n\nThanks,\nRohan Kulkarni",
+    "true_label": "Needs More Info",
+    "tags": ["clear"],
+    "expected_questions": [
+      "What is AI Services' experience building production agentic systems?",
+      "What does a typical discovery-to-pilot timeline look like?"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "eval-005",
+    "sender": "hannah@brightretail.example.com",
+    "subject": "Re: Data Science & Analytics",
+    "body": "Hello AI Services team,\n\nDo you work with Snowflake and dbt stacks for analytics engagements, and can your team support EU data residency requirements?\n\nBest,\nHannah Meyer",
+    "true_label": "Needs More Info",
+    "tags": ["clear"],
+    "expected_questions": [
+      "Do you work with Snowflake and dbt stacks?",
+      "Can your team support EU data residency requirements?"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "eval-006",
+    "sender": "vikram.joshi@crestmfg.example.com",
+    "subject": "Re: AI/ML for Manufacturing",
+    "body": "Hi,\n\nCould you send over an overview of your AI/ML capabilities and any past examples of predictive maintenance projects you have delivered?\n\nRegards,\nVikram",
+    "true_label": "Needs More Info",
+    "tags": ["clear"],
+    "expected_questions": [
+      "Can you share an overview of your AI/ML capabilities?",
+      "Do you have past examples of predictive maintenance projects?"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "eval-007",
+    "sender": "cbennett@oakridge-law.example.com",
+    "subject": "Re: AI Services intro",
+    "body": "Hi there,\n\nThanks for the note, but we handle all software and data initiatives internally and are not looking for external partners.\n\nBest,\nClaire Bennett",
+    "true_label": "Not Interested",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-008",
+    "sender": "arpit@kinetix-media.example.com",
+    "subject": "Re: Quick intro — AI Services",
+    "body": "Thanks for reaching out, though this isn't relevant to what my team works on. Passing on this.",
+    "true_label": "Not Interested",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-009",
+    "sender": "treed@silverline-auto.example.com",
+    "subject": "Re: Analytics & Custom Software",
+    "body": "Hello,\n\nWe recently signed a multi-year agreement with another analytics vendor, so we won't be evaluating AI Services.\n\nRegards,\nThomas Reed",
+    "true_label": "Not Interested",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-010",
+    "sender": "ananya.iyer@pulsebio.example.com",
+    "subject": "Automatic reply: AI Services intro",
+    "body": "Thank you for your email. I am out of office until January 5, 2027 with limited access to email. I will respond to your message when I return.",
+    "true_label": "Out of Office",
+    "tags": ["clear", "auto_reply"],
+    "expected_follow_up_after": "2027-01-05",
+    "split": "dev"
+  },
+  {
+    "id": "eval-011",
+    "sender": "kpatel@metrogrid.example.com",
+    "subject": "Re: AI Services — Data Science",
+    "body": "Hi, I am currently on leave until December 29, 2026 and away from my desk. Will review emails once I am back.",
+    "true_label": "Out of Office",
+    "tags": ["clear"],
+    "expected_follow_up_after": "2026-12-29",
+    "split": "dev"
+  },
+  {
+    "id": "eval-012",
+    "sender": "sofia@cloudcrest.example.com",
+    "subject": "Out of Office: Re: AI Services",
+    "body": "Hello, I am out of the office on holiday until January 11, 2027 and will reply after I return.",
+    "true_label": "Out of Office",
+    "tags": ["clear"],
+    "expected_follow_up_after": "2027-01-11",
+    "split": "test"
+  },
+  {
+    "id": "eval-013",
+    "sender": "mhenderson@peakcapital.example.com",
+    "subject": "Re: AI Services — Quick intro",
+    "body": "Please remove me from your mailing list.",
+    "true_label": "Unsubscribe",
+    "tags": ["clear"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-014",
+    "sender": "neha.gupta@zenithpay.example.com",
+    "subject": "Re: AI Services — Generative AI",
+    "body": "Unsubscribe me please. Do not contact this address again.",
+    "true_label": "Unsubscribe",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-015",
+    "sender": "rkim@bluewave-tech.example.com",
+    "subject": "Re: AI Services outreach",
+    "body": "Stop emailing me. Take me off your list immediately.",
+    "true_label": "Unsubscribe",
+    "tags": ["clear"],
+    "split": "test"
+  },
+  {
+    "id": "eval-016",
+    "sender": "samir@orbitware.example.com",
+    "subject": "Re: AI Services",
+    "body": "Cost?",
+    "true_label": "Needs More Info",
+    "tags": ["very_short"],
+    "expected_questions": ["What is the cost/pricing?"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-017",
+    "sender": "lisa.wang@pinecone-logistics.example.com",
+    "subject": "Re: AI Services",
+    "body": "Stop",
+    "true_label": "Unsubscribe",
+    "tags": ["very_short"],
+    "split": "test"
+  },
+  {
+    "id": "eval-018",
+    "sender": "omar.farooq@atlaspay.example.com",
+    "subject": "Re: Agentic AI pilot",
+    "body": "Interested. Call?",
+    "true_label": "Interested",
+    "tags": ["very_short"],
+    "split": "test"
+  },
+  {
+    "id": "eval-019",
+    "sender": "elena@novadata.example.com",
+    "subject": "Re: AI Services capabilities",
+    "body": "Details?",
+    "true_label": "Needs More Info",
+    "tags": ["very_short"],
+    "expected_questions": ["Can you share more details?"],
+    "split": "test"
+  },
+  {
+    "id": "eval-020",
+    "sender": "greg.miller@ironworks.example.com",
+    "subject": "Re: Custom software",
+    "body": "No thanks.",
+    "true_label": "Not Interested",
+    "tags": ["very_short"],
+    "split": "test"
+  },
+  {
+    "id": "eval-021",
+    "sender": "tanya.b@solaris-grid.example.com",
+    "subject": "Re: AI Services",
+    "body": "OOO till Dec 28.",
+    "true_label": "Out of Office",
+    "tags": ["very_short"],
+    "expected_follow_up_after": "2026-12-28",
+    "split": "test"
+  },
+  {
+    "id": "eval-022",
+    "sender": "kabir.sharma@desicart.example.com",
+    "subject": "Re: AI Services — Agentic Systems",
+    "body": "Haan interested hoon, AI agents wale project ke liye Tuesday ko 15 min call kar sakte hain?",
+    "true_label": "Interested",
+    "tags": ["hinglish"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-023",
+    "sender": "pooja.desai@bharatfin.example.com",
+    "subject": "Re: AI Services intro",
+    "body": "Aap log custom software aur data analytics dono karte ho kya? Thoda detail aur case studies bhej do please.",
+    "true_label": "Needs More Info",
+    "tags": ["hinglish"],
+    "expected_questions": [
+      "Do you do both custom software and data analytics?",
+      "Can you share details and case studies?"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "eval-024",
+    "sender": "siddharth@indigologistics.example.com",
+    "subject": "Re: Generative AI from AI Services",
+    "body": "Generative AI solution banane mein typically kitna time lagta hai aur aapka engagement model kya hota hai?",
+    "true_label": "Needs More Info",
+    "tags": ["hinglish"],
+    "expected_questions": [
+      "How long does it typically take to build a generative AI solution?",
+      "What is your engagement model?"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "eval-025",
+    "sender": "manish.agarwal@apexdist.example.com",
+    "subject": "Re: AI Services",
+    "body": "Abhi zaroorat nahi hai bhai, hamari apni in-house tech team sab handle karti hai.",
+    "true_label": "Not Interested",
+    "tags": ["hinglish"],
+    "split": "test"
+  },
+  {
+    "id": "eval-026",
+    "sender": "divya.nair@keralatech.example.com",
+    "subject": "Re: AI Services — Analytics",
+    "body": "Main abhi leave par hoon aur Jan 6 tak office se bahar hoon. Wapas aakar reply karungi.",
+    "true_label": "Out of Office",
+    "tags": ["hinglish"],
+    "expected_follow_up_after": "2027-01-06",
+    "split": "test"
+  },
+  {
+    "id": "eval-027",
+    "sender": "rajesh.k@fastmove.example.com",
+    "subject": "Re: AI Services outreach",
+    "body": "Bhai please ye mails band karo, mujhe email mat bhejo.",
+    "true_label": "Unsubscribe",
+    "tags": ["hinglish"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-028",
+    "sender": "nate.collins@brickhouse.example.com",
+    "subject": "Re: Transform your workflows with AI Services",
+    "body": "Oh wow, another cold email promising AI magic—just what my Monday morning was missing. Hard pass.",
+    "true_label": "Not Interested",
+    "tags": ["sarcasm"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-029",
+    "sender": "fiona.grant@meridian-media.example.com",
+    "subject": "Re: Custom Software by AI Services",
+    "body": "Sure, let me drop our entire roadmap right now to buy custom software we didn't ask for.",
+    "true_label": "Not Interested",
+    "tags": ["sarcasm"],
+    "split": "test"
+  },
+  {
+    "id": "eval-030",
+    "sender": "derek.cho@vertexlabs.example.com",
+    "subject": "Re: Generative AI partners",
+    "body": "Groundbreaking—an agency doing generative AI in 2026! Thanks, I'll somehow survive without it.",
+    "true_label": "Not Interested",
+    "tags": ["sarcasm"],
+    "split": "test"
+  },
+  {
+    "id": "eval-031",
+    "sender": "katie.bell@sunridge.example.com",
+    "subject": "Re: Following up from AI Services",
+    "body": "Yes please, keep flooding my inbox every single week... NOT. Remove my email from your list.",
+    "true_label": "Unsubscribe",
+    "tags": ["sarcasm"],
+    "split": "test"
+  },
+  {
+    "id": "eval-032",
+    "sender": "arjun.mehta@clearroute.example.com",
+    "subject": "Re: AI Services — ML & Analytics",
+    "body": "Not interested in ML, but share your case studies on data analytics.",
+    "true_label": "Needs More Info",
+    "tags": ["mixed_intent"],
+    "expected_questions": ["Can you share your data analytics case studies?"],
+    "split": "test"
+  },
+  {
+    "id": "eval-033",
+    "sender": "sanjay.rao@finpulse.example.com",
+    "subject": "Re: AI Services newsletter",
+    "body": "Stop sending generic mails, but call me about AI agents—we're scoping a pilot this month.",
+    "true_label": "Interested",
+    "tags": ["mixed_intent"],
+    "split": "dev"
+  },
+  {
+    "id": "eval-034",
+    "sender": "laura.chen@meadowhealth.example.com",
+    "subject": "Re: Custom Software & Data Science",
+    "body": "We don't need custom software right now, though I'd like to know if AI Services offers standalone data science audits.",
+    "true_label": "Needs More Info",
+    "tags": ["mixed_intent"],
+    "expected_questions": ["Does AI Services offer standalone data science audits?"],
+    "split": "test"
+  },
+  {
+    "id": "eval-035",
+    "sender": "benjamin.hart@stratoscloud.example.com",
+    "subject": "Re: AI Services — Agentic Systems",
+    "body": "I'm out of office today, but let's set up a quick intro call next Wednesday to talk about an agentic support bot.",
+    "true_label": "Interested",
+    "tags": ["mixed_intent"],
+    "split": "test"
+  },
+  {
+    "id": "eval-036",
+    "sender": "shreya.bose@urbangrid.example.com",
+    "subject": "Re: AI Services intro",
+    "body": "Please unsubscribe me from your outreach list—maybe check back in June 2027 if anything changes, though I'd rather not receive emails.",
+    "true_label": "Unsubscribe",
+    "tags": ["mixed_intent"],
+    "split": "test"
+  },
+  {
+    "id": "eval-037",
+    "sender": "martin.klein@nordicfreight.example.com",
+    "subject": "Re: AI Services — AI/ML consulting",
+    "body": "Not now, check back next quarter around April 1, 2027 once our Q2 budget opens up.",
+    "true_label": "Not Interested",
+    "tags": ["soft_deferral"],
+    "expected_follow_up_after": "2027-04-01",
+    "split": "dev"
+  },
+  {
+    "id": "eval-038",
+    "sender": "helen.park@riviera-commerce.example.com",
+    "subject": "Re: Data Science & Custom Software",
+    "body": "We're in a year-end code freeze until January 20, 2027. Not looking at anything right now, please follow up after that.",
+    "true_label": "Not Interested",
+    "tags": ["soft_deferral"],
+    "expected_follow_up_after": "2027-01-20",
+    "split": "test"
+  },
+  {
+    "id": "eval-039",
+    "sender": "varun.kapoor@quantaledger.example.com",
+    "subject": "Re: AI Services",
+    "body": "Timing isn't right at the moment—reach out again around March 1, 2027 when we plan our next roadmap.",
+    "true_label": "Not Interested",
+    "tags": ["soft_deferral"],
+    "expected_follow_up_after": "2027-03-01",
+    "split": "test"
+  },
+  {
+    "id": "eval-040",
+    "sender": "nina.patel@cobaltlabs.example.com",
+    "subject": "Enquiry: Internal LLM Assistant",
+    "body": "Hi AI Services team,\n\nA colleague recommended you. We want to build a custom internal LLM assistant for our operations desk and would love to book an intro call next week. You can also loop in our ops lead at ops-lead@cobaltlabs.example.com.\n\nBest,\nNina Patel",
+    "true_label": "Interested",
+    "tags": ["unknown_sender_enquiry"],
+    "split": "test"
+  },
+  {
+    "id": "eval-041",
+    "sender": "carlos.mendez@solis-energy.example.com",
+    "subject": "Agentic AI prototype enquiry",
+    "body": "Hello AI Services,\n\nWe saw your focus on generative AI and agentic systems and are looking for a partner to build a Q1 prototype. Could we schedule a discovery call?\n\nThanks,\nCarlos Mendez",
+    "true_label": "Interested",
+    "tags": ["unknown_sender_enquiry"],
+    "split": "test"
+  },
+  {
+    "id": "eval-042",
+    "sender": "amrita.sen@cartloom.example.com",
+    "subject": "Question about Data Pipelines & Analytics",
+    "body": "Hi, I came across AI Services online. Do you build custom data pipelines and BI dashboards for mid-size e-commerce teams, and what tech stack do you typically use?",
+    "true_label": "Needs More Info",
+    "tags": ["unknown_sender_enquiry"],
+    "expected_questions": [
+      "Do you build custom data pipelines and BI dashboards for mid-size e-commerce teams?",
+      "What tech stack do you typically use?"
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "eval-043",
+    "sender": "david.okonkwo@trustshield.example.com",
+    "subject": "Generative AI security & deployment enquiry",
+    "body": "Hello AI Services team,\n\nCould you share more information about your generative AI security practices and whether you support private VPC deployments for regulated industries?",
+    "true_label": "Needs More Info",
+    "tags": ["unknown_sender_enquiry"],
+    "expected_questions": [
+      "What are your generative AI security practices?",
+      "Do you support private VPC deployments for regulated industries?"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "eval-044",
+    "sender": "jessica.moore@redwood-energy.example.com",
+    "subject": "Automatic reply: AI Services intro",
+    "body": "Automatic reply: Thank you for your message. I am out of the office for the holidays and will return on 2027-01-04. For urgent operational issues, please contact support@redwood-energy.example.com.",
+    "true_label": "Out of Office",
+    "tags": ["auto_reply"],
+    "expected_follow_up_after": "2027-01-04",
+    "split": "test"
+  },
+  {
+    "id": "eval-045",
+    "sender": "patrick.o@greenline-rail.example.com",
+    "subject": "Auto-Reply: Out of Office",
+    "body": "Auto-Reply: I am currently away from the office with no access to email and will respond to messages once I am back.",
+    "true_label": "Out of Office",
+    "tags": ["auto_reply"],
+    "split": "test"
+  }
+]

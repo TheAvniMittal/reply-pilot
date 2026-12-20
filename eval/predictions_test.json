@@ -1,0 +1,901 @@
+[
+  {
+    "id": "eval-002",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "d.brooks@harborfin.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": "Daniel Brooks",
+      "company": null,
+      "intent": "Wants to schedule a discovery call to discuss a custom analytics pipeline project.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello,  This is timely\u2014we're planning a custom analytics pipeline in Q1 and would love to explore working with"
+  },
+  {
+    "id": "eval-003",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "meera@vervehealth.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": "Meera Krishnan",
+      "company": null,
+      "intent": "Schedule an introductory call to discuss a generative AI document\u2011triage project for VerveHealth",
+      "meeting_time_requested": "early next week",
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi team,  We are actively scoping a generative AI document-triage project and AI Services looks like a strong "
+  },
+  {
+    "id": "eval-005",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "hannah@brightretail.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": "Hannah Meyer",
+      "company": null,
+      "intent": "Inquire about Snowflake/dbt support and EU data residency compliance",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Do you work with Snowflake and dbt stacks for analytics engagements?",
+        "Can your team support EU data residency requirements?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello AI Services team,  Do you work with Snowflake and dbt stacks for analytics engagements, and can your tea"
+  },
+  {
+    "id": "eval-006",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "vikram.joshi@crestmfg.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": "Vikram",
+      "company": null,
+      "intent": "Request an overview of AI/ML capabilities and examples of predictive maintenance projects delivered by the company.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Could you send over an overview of your AI/ML capabilities?",
+        "Could you provide any past examples of predictive maintenance projects you have delivered?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi,  Could you send over an overview of your AI/ML capabilities and any past examples of predictive maintenanc"
+  },
+  {
+    "id": "eval-007",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "cbennett@oakridge-law.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": "Claire Bennett",
+      "company": null,
+      "intent": "The sender declines interest, stating they handle all software and data initiatives internally and are not looking for external partners.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hi there,  Thanks for the note, but we handle all software and data initiatives internally and are not looking"
+  },
+  {
+    "id": "eval-008",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "arpit@kinetix-media.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender declines the outreach, stating it is not relevant to their team.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Thanks for reaching out, though this isn't relevant to what my team works on. Passing on this."
+  },
+  {
+    "id": "eval-009",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "treed@silverline-auto.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": "Thomas Reed",
+      "company": null,
+      "intent": "They are not evaluating AI Services because they have a multi-year agreement with another analytics vendor.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello,  We recently signed a multi-year agreement with another analytics vendor, so we won't be evaluating AI "
+  },
+  {
+    "id": "eval-012",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'out of office' (return_date: 2027-01-11)",
+    "sender_email": "sofia@cloudcrest.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": "2027-01-11",
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello, I am out of the office on holiday until January 11, 2027 and will reply after I return."
+  },
+  {
+    "id": "eval-014",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'unsubscribe'",
+    "sender_email": "neha.gupta@zenithpay.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Unsubscribe me please. Do not contact this address again."
+  },
+  {
+    "id": "eval-015",
+    "split": "test",
+    "tags": [
+      "clear"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'take me off'",
+    "sender_email": "rkim@bluewave-tech.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Stop emailing me. Take me off your list immediately."
+  },
+  {
+    "id": "eval-017",
+    "split": "test",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "lisa.wang@pinecone-logistics.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to unsubscribe from further communications.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Stop"
+  },
+  {
+    "id": "eval-018",
+    "split": "test",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "omar.farooq@atlaspay.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": null,
+      "company": null,
+      "intent": "Wants to schedule a call to discuss the Agentic AI pilot",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Interested. Call?"
+  },
+  {
+    "id": "eval-019",
+    "split": "test",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "elena@novadata.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "Requesting more details about AI services",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Details?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Details?"
+  },
+  {
+    "id": "eval-020",
+    "split": "test",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "greg.miller@ironworks.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "Sender declines the offer",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "No thanks."
+  },
+  {
+    "id": "eval-021",
+    "split": "test",
+    "tags": [
+      "very_short"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'ooo' (return_date: 2026-12-28)",
+    "sender_email": "tanya.b@solaris-grid.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": "2026-12-28",
+      "contact_email_in_body": null
+    },
+    "body_preview": "OOO till Dec 28."
+  },
+  {
+    "id": "eval-023",
+    "split": "test",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "pooja.desai@bharatfin.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants details and case studies about custom software and data analytics services.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Aap log custom software aur data analytics dono karte ho kya?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Aap log custom software aur data analytics dono karte ho kya? Thoda detail aur case studies bhej do please."
+  },
+  {
+    "id": "eval-024",
+    "split": "test",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "siddharth@indigologistics.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to know the typical timeline and engagement model for building a Generative AI solution.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "How long does it typically take to build a Generative AI solution?",
+        "What is your engagement model?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Generative AI solution banane mein typically kitna time lagta hai aur aapka engagement model kya hota hai?"
+  },
+  {
+    "id": "eval-025",
+    "split": "test",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "manish.agarwal@apexdist.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender states they do not need AI services because their in-house team handles everything.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Abhi zaroorat nahi hai bhai, hamari apni in-house tech team sab handle karti hai."
+  },
+  {
+    "id": "eval-026",
+    "split": "test",
+    "tags": [
+      "hinglish"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "divya.nair@keralatech.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "name": null,
+      "company": null,
+      "intent": "The sender is currently on leave and will respond after Jan 6.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": "2027-01-06",
+      "follow_up_phrase": "Jan 6",
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Main abhi leave par hoon aur Jan 6 tak office se bahar hoon. Wapas aakar reply karungi."
+  },
+  {
+    "id": "eval-029",
+    "split": "test",
+    "tags": [
+      "sarcasm"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "fiona.grant@meridian-media.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender sarcastically declines the proposal and shows no interest in buying custom software.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Sure, let me drop our entire roadmap right now to buy custom software we didn't ask for."
+  },
+  {
+    "id": "eval-030",
+    "split": "test",
+    "tags": [
+      "sarcasm"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "derek.cho@vertexlabs.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "The sender sarcastically dismisses the generative AI offering, indicating no interest.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Groundbreaking\u2014an agency doing generative AI in 2026! Thanks, I'll somehow survive without it."
+  },
+  {
+    "id": "eval-031",
+    "split": "test",
+    "tags": [
+      "sarcasm"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'remove my email'",
+    "sender_email": "katie.bell@sunridge.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Yes please, keep flooding my inbox every single week... NOT. Remove my email from your list."
+  },
+  {
+    "id": "eval-032",
+    "split": "test",
+    "tags": [
+      "mixed_intent"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "arjun.mehta@clearroute.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "Share case studies on data analytics.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Not interested in ML, but share your case studies on data analytics."
+  },
+  {
+    "id": "eval-034",
+    "split": "test",
+    "tags": [
+      "mixed_intent"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "laura.chen@meadowhealth.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to know whether AI Services provides standalone data science audit services.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Do you offer standalone data science audits?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "We don't need custom software right now, though I'd like to know if AI Services offers standalone data science"
+  },
+  {
+    "id": "eval-035",
+    "split": "test",
+    "tags": [
+      "mixed_intent"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "benjamin.hart@stratoscloud.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": null,
+      "company": null,
+      "intent": "Schedule a quick introductory call next Wednesday to discuss an agentic support bot.",
+      "meeting_time_requested": "2026-12-23",
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "I'm out of office today, but let's set up a quick intro call next Wednesday to talk about an agentic support b"
+  },
+  {
+    "id": "eval-036",
+    "split": "test",
+    "tags": [
+      "mixed_intent"
+    ],
+    "true_label": "Unsubscribe",
+    "predicted_label": "Unsubscribe",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "shreya.bose@urbangrid.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Unsubscribe",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants to be unsubscribed from the outreach list.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Please unsubscribe me from your outreach list\u2014maybe check back in June 2027 if anything changes, though I'd ra"
+  },
+  {
+    "id": "eval-038",
+    "split": "test",
+    "tags": [
+      "soft_deferral"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "helen.park@riviera-commerce.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "They are currently in a code freeze and ask to be contacted after January 20, 2027.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": "2027-01-20",
+      "follow_up_phrase": "please follow up after that",
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "We're in a year-end code freeze until January 20, 2027. Not looking at anything right now, please follow up af"
+  },
+  {
+    "id": "eval-039",
+    "split": "test",
+    "tags": [
+      "soft_deferral"
+    ],
+    "true_label": "Not Interested",
+    "predicted_label": "Not Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "varun.kapoor@quantaledger.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Not Interested",
+      "name": null,
+      "company": null,
+      "intent": "They ask to be contacted again around March 1, 2027 regarding AI services.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": "2027-03-01",
+      "follow_up_phrase": "around March 1, 2027",
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Timing isn't right at the moment\u2014reach out again around March 1, 2027 when we plan our next roadmap."
+  },
+  {
+    "id": "eval-040",
+    "split": "test",
+    "tags": [
+      "unknown_sender_enquiry"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "nina.patel@cobaltlabs.example.com",
+    "body_emails_found": [
+      "ops-lead@cobaltlabs.example.com"
+    ],
+    "email_mismatch": true,
+    "extracted": {
+      "label": "Interested",
+      "name": "Nina Patel",
+      "company": "Cobalt Labs",
+      "intent": "The sender wants to schedule an introductory call next week to discuss building a custom internal LLM assistant for their operations desk.",
+      "meeting_time_requested": null,
+      "questions_asked": [],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": "ops-lead@cobaltlabs.example.com"
+    },
+    "body_preview": "Hi AI Services team,  A colleague recommended you. We want to build a custom internal LLM assistant for our op"
+  },
+  {
+    "id": "eval-041",
+    "split": "test",
+    "tags": [
+      "unknown_sender_enquiry"
+    ],
+    "true_label": "Interested",
+    "predicted_label": "Interested",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "carlos.mendez@solis-energy.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Interested",
+      "name": "Carlos Mendez",
+      "company": null,
+      "intent": "Wants to schedule a discovery call to discuss building a Q1 prototype for generative AI and agentic systems",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Could we schedule a discovery call?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello AI Services,  We saw your focus on generative AI and agentic systems and are looking for a partner to bu"
+  },
+  {
+    "id": "eval-043",
+    "split": "test",
+    "tags": [
+      "unknown_sender_enquiry"
+    ],
+    "true_label": "Needs More Info",
+    "predicted_label": "Needs More Info",
+    "correct": true,
+    "decided_by": "llm",
+    "rule_reason": null,
+    "sender_email": "david.okonkwo@trustshield.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Needs More Info",
+      "name": null,
+      "company": null,
+      "intent": "The sender wants details on generative AI security practices and private VPC deployment support for regulated industries.",
+      "meeting_time_requested": null,
+      "questions_asked": [
+        "Could you share more information about your generative AI security practices?",
+        "Do you support private VPC deployments for regulated industries?"
+      ],
+      "follow_up_after": null,
+      "follow_up_phrase": null,
+      "off_topic": false,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Hello AI Services team,  Could you share more information about your generative AI security practices and whet"
+  },
+  {
+    "id": "eval-044",
+    "split": "test",
+    "tags": [
+      "auto_reply"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'automatic reply' (return_date: 2027-01-04)",
+    "sender_email": "jessica.moore@redwood-energy.example.com",
+    "body_emails_found": [
+      "support@redwood-energy.example.com"
+    ],
+    "email_mismatch": true,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": "2027-01-04",
+      "contact_email_in_body": "support@redwood-energy.example.com"
+    },
+    "body_preview": "Automatic reply: Thank you for your message. I am out of the office for the holidays and will return on 2027-0"
+  },
+  {
+    "id": "eval-045",
+    "split": "test",
+    "tags": [
+      "auto_reply"
+    ],
+    "true_label": "Out of Office",
+    "predicted_label": "Out of Office",
+    "correct": true,
+    "decided_by": "rule",
+    "rule_reason": "matched: 'auto-reply'",
+    "sender_email": "patrick.o@greenline-rail.example.com",
+    "body_emails_found": [],
+    "email_mismatch": false,
+    "extracted": {
+      "label": "Out of Office",
+      "follow_up_after": null,
+      "contact_email_in_body": null
+    },
+    "body_preview": "Auto-Reply: I am currently away from the office with no access to email and will respond to messages once I am"
+  }
+]
